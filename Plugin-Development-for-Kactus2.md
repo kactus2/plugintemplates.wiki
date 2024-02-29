@@ -1,6 +1,3 @@
-Plugin Development for Kactus2[](#Plugin-Development-for-Kactus2)
-==================================================================
-
 Installing the plugin templates[](#Installing-the-plugin-templates)
 --------------------------------------------------------------------
 
