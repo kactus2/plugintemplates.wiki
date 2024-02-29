@@ -371,7 +371,7 @@ LibraryInterface defines an interface to operate the IP-XACT-library.
 
 Example usage:  
 ```c++
-    foreach (QSharedPointer<ComponentInstance> instance, *design->getComponentInstances())
+    for (QSharedPointer<ComponentInstance> instance : *design->getComponentInstances())
     {
         // Component instance knows which component it is instantiating.
         QSharedPointer<VLNV> vlnv = instance->getComponentRef();
