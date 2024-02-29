@@ -7,7 +7,8 @@ The current plugin architecture is illustrated in the image below. The API allow
 
 Kactus2 exports the library interface (KactusAPI/include/LibraryInterface.h) to be available for use in generator plugins. Through this interface plugins may read, modify and create IP-XACT components and designs. Other plugins may access and modify the affected IP-XACT component. Usage of the library interface is described further within this document.
 
-![](/images/PluginAPI/PluginArchitechture.png)
+![Plugin architecture](https://github.com/kactus2/plugintemplates/assets/35895906/89332ddb-b35f-48da-a28e-762db6955cac)
+
 
 class IPlugin[](#class-IPlugin)
 --------------------------------
